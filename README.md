@@ -1,0 +1,10 @@
+# Chris Chen
+
+Builder and automation engineer based in Los Angeles. I design and ship internal tools, AI workflows, and self-hosted software systems.
+
+### Featured Public Repositories
+
+- **[integration-repair-demo](https://github.com/cchen0800/integration-repair-demo)** — Python webhook idempotency repair with a reproducible Docker acceptance test suite.
+- **[felt](https://github.com/cchen0800/felt)** — Self-hosted, real-time No-Limit Hold'em home-game PWA with a settle-up ledger (TypeScript, WebSockets, Postgres).
+- **[instinct](https://github.com/cchen0800/instinct)** — Local platform fighter vs. CPU opponents built with TypeScript, Three.js, and Vite.
+- **[compounding-systems](https://github.com/cchen0800/compounding-systems)** — Empirical research on AI-first software design: when agent work should become code, and whether change gets cheaper over time.
