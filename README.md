@@ -4,6 +4,7 @@ Builder and automation engineer based in Los Angeles. I design and ship internal
 
 ### Featured Public Repositories
 
+- **[jarvis](https://github.com/cchen0800/jarvis)** — Bedroom room-agent on a Mac Mini: wake word, local STT, Claude brain, Govee lights, Fire TV, Spotify, HomePod, and a TV stage.
 - **[integration-repair-demo](https://github.com/cchen0800/integration-repair-demo)** — Python webhook idempotency repair with a reproducible Docker acceptance test suite.
 - **[felt](https://github.com/cchen0800/felt)** — Self-hosted, real-time No-Limit Hold'em home-game PWA with a settle-up ledger (TypeScript, WebSockets, Postgres).
 - **[instinct](https://github.com/cchen0800/instinct)** — Local platform fighter vs. CPU opponents built with TypeScript, Three.js, and Vite.
